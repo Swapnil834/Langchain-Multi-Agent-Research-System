@@ -1,0 +1,9 @@
+from .prompt import (
+    WEB_SEARCH_SYSTEM_PROMPT,
+    WEB_PAGE_EXTRACTOR_SYSTEM_PROMPT,
+)
+
+__all__ = [
+    "WEB_SEARCH_SYSTEM_PROMPT",
+    "WEB_PAGE_EXTRACTOR_SYSTEM_PROMPT",
+]
